@@ -9,7 +9,8 @@
         en: '2 El Shishini St., off Maryoutiya Rd., Faisal, Giza'
       },
       maps: 'https://maps.app.goo.gl/sdEFymdoueE3Tbi6A',
-      phone: '01127016403'
+      phones: ['01127016403'],
+      logo: 'Logos/baraka logo.jpeg'
     },
     {
       id: 2,
@@ -20,7 +21,8 @@
         en: 'El Nadi St. (No. 13 - El Nadi St. Extension, Tanta)'
       },
       maps: 'https://maps.app.goo.gl/6DPhfwSG4xnfmXBr9',
-      phone: '01200284350'
+      phones: ['01200284350'],
+      logo: 'Logos/alhouda_logo.webp'
     },
     {
       id: 3,
@@ -31,15 +33,87 @@
         en: 'Street 12, Sheiba El Nakariya, Zagazig, Sharqia (Second location: Hay El Zohour, Street 1)'
       },
       maps: 'https://maps.app.goo.gl/mwm6r7Zeuz6TVsLn7',
-      phone: '0552333630'
+      phones: ['0552333630'],
+      logo: 'Logos/alkhatab_logo.jpg'
+    },
+    {
+      id: 4,
+      name: { ar: 'إبيدس فارما', en: 'Epidis Pharma' },
+      governorate: { ar: 'القاهرة', en: 'Cairo' },
+      address: {
+        ar: 'EPIDIS PHARMA إبــــيــدس فـــــــــارمــــا (مستلزمات وأجهزة طبية - لوازم صيدليات ومستشفيات), Nasr City, عصام بحر، مدينة نصر، محافظة القاهرة‬',
+        en: 'EPIDIS PHARMA (medical supplies and devices, pharmacy and hospital supplies), Essam Bahr, Nasr City, Cairo'
+      },
+      maps: 'https://maps.app.goo.gl/XwHh6XxiXnYhnH9r5',
+      phones: ['01063557575', '01066593950'],
+      logo: 'Logos/epidis_logo.jpg'
+    },
+    {
+      id: 5,
+      name: { ar: 'الهادي فارما', en: 'Al Hady Pharma' },
+      governorate: { ar: 'المنصورة', en: 'Mansoura' },
+      address: {
+        ar: 'شارع الترعة، قسم ثان المنصورة، محافظة الدقهلية',
+        en: 'El Teraa Street, Second Mansoura District, Dakahlia Governorate'
+      },
+      maps: 'https://maps.app.goo.gl/p6SA15dJnoMM69ew9',
+      phones: ['01503344466', '01004445163'],
+      logo: 'Logos/hady_logo.jpg'
+    },
+    {
+      id: 6,
+      name: { ar: 'الرؤى والنور', en: 'Al Roaa & Al Nour' },
+      governorate: { ar: 'الغربية', en: 'Gharbia' },
+      address: {
+        ar: '15 شارع التأمين الصحي (خلف المرور)، مدينة سمنود، محافظة الغربية',
+        en: '15 El Taameen El Sehy Street (behind the traffic office), Samannoud, Gharbia Governorate'
+      },
+      maps: 'https://maps.app.goo.gl/VPkTTpTihGJvJvoe9',
+      phones: ['01006593596', '040-2977730'],
+      logo: 'Logos/elnour_logo.jpg'
+    },
+    {
+      id: 7,
+      name: { ar: 'ستروكا', en: 'Stroka' },
+      governorate: { ar: 'الجيزة', en: 'Giza' },
+      address: { ar: '', en: '' },
+      phones: ['01142042038'],
+      logo: 'Logos/stroka_logo.jpeg'
+    },
+    {
+      id: 8,
+      name: { ar: 'الفاتح فارما', en: 'Alfateh Pharma' },
+      governorate: { ar: 'القاهرة', en: 'Cairo' },
+      address: { ar: '28 شارع إسماعيل كامل، المتفرع من شارع راغب، بجوار محطة مترو حلوان في القاهرة', en: '28 Ismail Kamel Street, off Ragheb Street, beside Helwan Metro Station, Cairo' },
+      maps: 'https://maps.app.goo.gl/njfiKWNU9MEs8a5K7',
+      phones: ['01002000284', '0228164816'],
+      logo: 'Logos/alfateh_logo.jpg'
+    },
+    {
+      id: 9,
+      name: { ar: 'الصفا ميديكال', en: 'Al Safa Medical' },
+      governorate: { ar: 'القاهرة', en: 'Cairo' },
+      address: { ar: '26 شارع السد العالي، المنطقة الثامنة، مدينة نصر، القاهرة', en: '26 El Sad El Aaly Street, Eighth District, Nasr City, Cairo' },
+      maps: 'https://maps.app.goo.gl/7VC2GzPbVT6StGRv9',
+      phones: ['01159200622'],
+      logo: 'Logos/safa_logo.jpg'
+    },
+    {
+      id: 10,
+      name: { ar: 'الفتح فارما', en: 'Alfath Pharma' },
+      governorate: { ar: 'كفر الشيخ', en: 'Kafr El Sheikh' },
+      address: { ar: 'تقسيم النيابة الإدارية، برج الحرية، كفر الشيخ', en: 'Administrative Prosecution Division, El Horeya Tower, Kafr El Sheikh' },
+      maps: 'https://maps.app.goo.gl/PFpcMKNWDZdJc5aM9',
+      phones: ['01023330167', '01012985795'],
+      logo: 'Logos/alfath_logo.jpg'
     }
   ];
 
   const branches = [
     ...activeBranches.map(branch => ({ ...branch, status: 'active' })),
-    ...Array.from({ length: 47 }, (_, index) => ({
-      id: index + 4,
-      name: { ar: `الفرع ${index + 4}`, en: `Branch ${index + 4}` },
+    ...Array.from({ length: 40 }, (_, index) => ({
+      id: index + 11,
+      name: { ar: `الفرع ${index + 11}`, en: `Branch ${index + 11}` },
       status: 'comingSoon'
     }))
   ];
@@ -57,8 +131,9 @@
       : (language === 'en' ? 'Available Now' : 'متاح حالياً');
     const name = text(branch.name);
     const governorate = text(branch.governorate);
-    const image = comingSoon ? fullLogo : iconLogo;
-    const content = `<img src="${image}" alt="${comingSoon ? 'Curaval Castle' : 'Curaval Castle emblem'}">
+    const image = comingSoon ? fullLogo : (branch.logo || iconLogo);
+    const logoSize = branch.id === 6 ? ' logo-roaa' : branch.id === 5 ? ' logo-hady' : branch.id === 4 ? ' logo-epidis' : branch.id === 2 ? ' logo-hoda' : branch.id === 10 ? ' logo-alfath' : '';
+    const content = `<img class="branch-card-logo${logoSize}" src="${image}" alt="${comingSoon ? 'Curaval Castle' : name}">
       <h3>${name}</h3>
       ${comingSoon ? `<small class="soon">${label}</small>` : `<small>${governorate}</small><span class="branch-status">${label}</span>`}`;
 
@@ -108,16 +183,16 @@
     }
 
     return `<div class="branch-detail">
-      <div class="branch-emblem"><img src="${iconLogo}" alt="Curaval Castle emblem"></div>
+      <div class="branch-emblem"><img src="${branch.logo || iconLogo}" alt="${title}"></div>
       <h2 class="branch-name" id="branch-title">${title}</h2>
       <p class="branch-governorate">${text(branch.governorate)}</p>
       <div class="branch-info-list">
-        <a class="branch-info-item" href="${branch.maps}" target="_blank" rel="noopener noreferrer">
+        ${branch.maps && text(branch.address) ? `<a class="branch-info-item" href="${branch.maps}" target="_blank" rel="noopener noreferrer">
           ${pinIcon}<span class="branch-info-copy"><strong>${language === 'en' ? 'Open in Google Maps' : 'العنوان على الخريطة'}</strong><span>${text(branch.address)}</span></span>
-        </a>
-        <a class="branch-info-item" href="tel:${branch.phone}" dir="ltr">
-          ${phoneIcon}<span class="branch-info-copy"><strong>${language === 'en' ? 'Call the branch' : 'اتصل بالفرع'}</strong><span>${branch.phone}</span></span>
-        </a>
+        </a>` : ''}
+        ${(branch.phones || (branch.phone ? [branch.phone] : [])).map(phone => `<a class="branch-info-item" href="tel:${phone}" dir="ltr">
+          ${phoneIcon}<span class="branch-info-copy"><strong>${language === 'en' ? 'Call the branch' : 'اتصل بالفرع'}</strong><span>${phone}</span></span>
+        </a>`).join('')}
       </div>
     </div>`;
   }
