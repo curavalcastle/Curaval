@@ -995,7 +995,6 @@ body.dark .return-home img {
 .about-values-section{padding-block:clamp(48px,7vw,90px)}
 .about-story-section{padding-block:clamp(48px,7vw,90px)}
 .about-story-video{width:min(100%,620px);aspect-ratio:1/1;margin:2rem auto 0;overflow:hidden;border-radius:20px;background:#071324;box-shadow:0 24px 60px rgba(7,19,36,.2)}
-.about-story-video iframe{display:block;width:100%;height:100%;border:0}
 .site-footer{background:#071324;color:#e2e8f0;padding:54px 0 0}
 .site-footer .footer-layout{display:grid;grid-template-columns:1.2fr .8fr 1.1fr;gap:clamp(28px,5vw,76px);align-items:start;padding-bottom:40px;direction:rtl}
 .site-footer .footer-brand-heading{display:flex;align-items:center;gap:16px}.site-footer .footer-logo{width:64px;height:64px;object-fit:contain}.site-footer h2,.site-footer h3{color:#10b981;margin:0 0 16px}.site-footer .footer-brand-heading h2{font-size:clamp(1.5rem,2vw,2rem);margin:0}.site-footer .footer-summary{line-height:1.9;color:#cbd5e1;max-width:390px;margin:18px 0}.site-footer .footer-social-links{display:flex;gap:10px;align-items:center}.site-footer .footer-social-links>a,.site-footer .footer-social-placeholder{display:grid;width:46px;height:46px;place-items:center;background:rgba(255,255,255,.1);color:#cbd5e1;border-radius:4px;text-decoration:none;transition:background .2s,color .2s}.site-footer .footer-social-links>a:hover{background:#10b981;color:#071324}.site-footer .footer-social-links svg{width:20px;height:20px;fill:currentColor;stroke:currentColor;stroke-width:1.5}.site-footer .footer-social-links a:nth-child(2) svg{fill:none}.site-footer .footer-nav{display:grid}.site-footer .footer-nav a{color:#cbd5e1;text-decoration:none;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.16);line-height:1.7}.site-footer .footer-nav a:hover{color:#10b981}.site-footer .footer-contact p,.site-footer .footer-contact>a{display:flex;align-items:flex-start;gap:12px;color:#cbd5e1;line-height:1.9;text-decoration:none;margin:0 0 18px}.site-footer .footer-contact svg{flex:0 0 20px;width:20px;color:#10b981;margin-top:4px}.site-footer .copyright{border-top:1px solid rgba(255,255,255,.18);padding:20px 0;text-align:center;color:#cbd5e1}
@@ -1444,4 +1443,78 @@ body.dark .return-home img {
   color: #94a3b8 !important;
   font-size: 1.15rem !important;
   line-height: 1.8 !important;
+}
+
+/* Keep navbar dropdowns fitted to their actual option rows. */
+.site-header .nav-dropdown-menu,
+.site-header .nav-submenu-menu{
+  box-sizing:border-box!important;
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  align-content:start!important;
+  grid-auto-rows:min-content!important;
+  gap:4px!important;
+  padding-block:8px!important;
+}
+.site-header .nav-dropdown-menu>* ,
+.site-header .nav-submenu-menu>*{
+  height:auto!important;
+  min-height:0!important;
+  align-self:start!important;
+}
+@media(max-width:760px){
+  #primary-navigation .nav-dropdown-menu,
+  #primary-navigation .nav-submenu-menu{
+    height:auto!important;
+    min-height:0!important;
+    align-content:start!important;
+    grid-auto-rows:min-content!important;
+    gap:3px!important;
+    padding-block:3px!important;
+  }
+  #primary-navigation.nav-links{
+    height:auto!important;
+    min-height:0!important;
+    max-height:calc(100dvh - 68px)!important;
+    align-content:start!important;
+    grid-auto-rows:min-content!important;
+    overflow-y:auto!important;
+  }
+  #primary-navigation #media-dropdown-menu a,
+  #primary-navigation #media-dropdown-menu a span{
+    color:#fff!important;
+  }
+  #primary-navigation #media-dropdown-menu a:hover,
+  #primary-navigation #media-dropdown-menu a:focus-visible{
+    color:#50ccbc!important;
+  }
+}
+
+/* Mobile home: let the hero video run behind the fixed header up to the page edge. */
+@media(max-width:760px){
+  body:has(#home-view.active-view) .site-header{
+    background:transparent!important;
+    -webkit-backdrop-filter:none!important;
+    backdrop-filter:none!important;
+    border-color:transparent!important;
+    box-shadow:none!important;
+  }
+  #home-view .hero.section{overflow:visible!important}
+  #home-view .hero.section .hero-bg-video{
+    top:-68px!important;
+    height:calc(100% + 68px)!important;
+  }
+}
+
+/* Mobile story video: let Facebook's responsive plugin size itself inside the card. */
+@media(max-width:760px){
+  .about-story-video{
+    width:100%!important;
+    max-width:100%!important;
+    max-height:none!important;
+    height:auto!important;
+    aspect-ratio:16/9!important;
+    overflow:hidden!important;
+  }
 }
