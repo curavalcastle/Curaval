@@ -1483,7 +1483,7 @@ body.dark .return-home img {
   }
   #primary-navigation #media-dropdown-menu a,
   #primary-navigation #media-dropdown-menu a span{
-    color:#fff!important;
+    color:#071324!important;
   }
   #primary-navigation #media-dropdown-menu a:hover,
   #primary-navigation #media-dropdown-menu a:focus-visible{
@@ -1517,4 +1517,321 @@ body.dark .return-home img {
     aspect-ratio:16/9!important;
     overflow:hidden!important;
   }
+}
+
+/* Match the media options to the dark text in the social menu. */
+#primary-navigation #media-dropdown-menu a,
+#primary-navigation #media-dropdown-menu a span {
+  color: #071324 !important;
+}
+
+#primary-navigation #media-dropdown-menu {
+  box-sizing: border-box !important;
+  width: min(320px, calc(100vw - 32px)) !important;
+  min-width: 0 !important;
+}
+#primary-navigation #media-dropdown-menu a {
+  box-sizing: border-box !important;
+  display: block !important;
+  width: 100% !important;
+  white-space: normal !important;
+  overflow-wrap: anywhere;
+  line-height: 1.6 !important;
+  border-radius: 8px;
+  transition: background-color .2s ease, color .2s ease !important;
+  cursor: pointer;
+  transform: none !important;
+}
+#primary-navigation #media-dropdown-menu a:hover,
+#primary-navigation #media-dropdown-menu a:focus-visible,
+#primary-navigation #media-dropdown-menu a:active {
+  background-color: #f1f5f9 !important;
+  color: #0f766e !important;
+}
+#primary-navigation #media-dropdown-menu a:hover span,
+#primary-navigation #media-dropdown-menu a:focus-visible span {
+  color: inherit !important;
+}
+@media(max-width:760px){
+  #primary-navigation #media-dropdown-menu {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+}
+
+/* The About title uses the same Arabic heading face as the partnership page. */
+#about .about-page-title {
+  font-family: Zain, Cairo, sans-serif !important;
+  font-weight: 700 !important;
+  letter-spacing: -.025em !important;
+}
+
+/* Journal is a separate view, with a link on the home page. */
+#magazine:not(.active-view) { display: none !important; }
+#magazine.magazine-view.active-view {
+  display: grid !important;
+  place-items: center !important;
+  background: radial-gradient(ellipse at 20% 10%, #24577a 0%, transparent 48%),
+              linear-gradient(145deg, #10283f, #071324) !important;
+}
+#magazine .magazine-card {
+  background: linear-gradient(145deg, rgba(224,242,254,.14), rgba(186,230,253,.05)) !important;
+  border-color: rgba(186,230,253,.35) !important;
+  box-shadow: 0 24px 70px rgba(7,19,36,.3) !important;
+  color: #f0f9ff !important;
+}
+#magazine .magazine-card-glow { background: rgba(56,189,248,.2) !important; }
+#magazine .magazine-badge {
+  color: #bae6fd !important;
+  border-color: rgba(125,211,252,.4) !important;
+  background: rgba(56,189,248,.1) !important;
+}
+#magazine .magazine-badge svg, #magazine .magazine-highlight svg { color: #7dd3fc !important; }
+#magazine h1 { color: #f0f9ff !important; text-shadow: none !important; }
+#magazine .magazine-accent {
+  background: linear-gradient(90deg,#7dd3fc,#bae6fd) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+}
+#magazine p, #magazine .magazine-highlight { color: #dbeafe !important; }
+#magazine .magazine-highlight {
+  background: rgba(186,230,253,.08) !important;
+  border-color: rgba(186,230,253,.2) !important;
+}
+.home-journal-teaser {
+  text-align: center;
+  background: linear-gradient(145deg,#f0f9ff,#e0f2fe);
+  color: #10283f;
+}
+.home-journal-teaser h2 { max-width: 760px; margin: 12px auto 24px; color: #0c4a6e; }
+.journal-teaser-kicker { color: #0369a1; font-weight: 700; letter-spacing: .12em; }
+.journal-teaser-link {
+  display: inline-block;
+  padding: 10px 24px;
+  border-radius: 99px;
+  background: #0c4a6e;
+  color: #fff;
+  font-weight: 700;
+}
+
+/* Match the home journal card to the journal view. */
+.home-journal-teaser {
+  display: grid;
+  place-items: center;
+  padding: 80px 24px !important;
+  background: radial-gradient(ellipse at 20% 10%, #24577a 0%, transparent 48%),
+              linear-gradient(145deg, #10283f, #071324) !important;
+}
+.home-journal-teaser .magazine-card {
+  background: linear-gradient(145deg, rgba(224,242,254,.14), rgba(186,230,253,.05)) !important;
+  border-color: rgba(186,230,253,.35) !important;
+  box-shadow: 0 24px 70px rgba(7,19,36,.3) !important;
+  color: #f0f9ff !important;
+}
+.home-journal-teaser .magazine-card-glow { background: rgba(56,189,248,.2) !important; }
+.home-journal-teaser .magazine-badge {
+  color: #bae6fd !important;
+  border-color: rgba(125,211,252,.4) !important;
+  background: rgba(56,189,248,.1) !important;
+}
+.home-journal-teaser .magazine-badge svg,
+.home-journal-teaser .magazine-highlight svg { color: #7dd3fc !important; }
+.home-journal-teaser .magazine-card h2 {
+  max-width: 850px;
+  margin: 30px auto 18px;
+  color: #f0f9ff;
+  font: 800 clamp(2rem,4vw,3.2rem)/1.55 Cairo,sans-serif !important;
+  text-shadow: none;
+}
+.home-journal-teaser .magazine-accent {
+  background: linear-gradient(90deg,#7dd3fc,#bae6fd) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+}
+.home-journal-teaser .magazine-description,
+.home-journal-teaser .magazine-highlight { color: #dbeafe !important; }
+.home-journal-teaser .magazine-highlight {
+  background: rgba(186,230,253,.08) !important;
+  border-color: rgba(186,230,253,.2) !important;
+}
+.home-journal-teaser .journal-teaser-link {
+  position: absolute;
+  inset: 0;
+  display: block;
+  padding: 0;
+  border-radius: inherit;
+  background: transparent;
+}
+.home-journal-teaser .journal-teaser-link:focus-visible {
+  outline: 3px solid #7dd3fc;
+  outline-offset: -5px;
+}
+@media (max-width:680px) {
+  .home-journal-teaser { padding: 48px 16px !important; }
+  .home-journal-teaser .magazine-card h2 { font-size: 1.7rem !important; }
+}
+
+/* Keep journal text legible on both the home card and the journal page. */
+#magazine.magazine-view.active-view,
+.home-journal-teaser {
+  background: #f4faff !important;
+}
+#magazine.magazine-view.active-view { animation: none !important; }
+#magazine .magazine-card,
+.home-journal-teaser .magazine-card {
+  background: linear-gradient(145deg, #183d58, #0b2035) !important;
+  border: 1px solid #397499 !important;
+  color: #f0f9ff !important;
+  opacity: 1 !important;
+  box-shadow: 0 24px 60px rgba(11,32,53,.22) !important;
+  backdrop-filter: none !important;
+}
+#magazine .magazine-card h1,
+.home-journal-teaser .magazine-card h2 {
+  color: #f0f9ff !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+}
+#magazine .magazine-card .magazine-accent,
+.home-journal-teaser .magazine-card .magazine-accent {
+  background: none !important;
+  color: #7dd3fc !important;
+  -webkit-text-fill-color: #7dd3fc !important;
+}
+#magazine .magazine-card .magazine-description,
+.home-journal-teaser .magazine-card .magazine-description,
+#magazine .magazine-card .magazine-highlight,
+.home-journal-teaser .magazine-card .magazine-highlight {
+  color: #e0f2fe !important;
+  opacity: 1 !important;
+}
+#magazine .magazine-card .magazine-badge,
+.home-journal-teaser .magazine-card .magazine-badge {
+  color: #bae6fd !important;
+  background: #204964 !important;
+  border-color: #4385aa !important;
+}
+#magazine .magazine-card .magazine-highlight,
+.home-journal-teaser .magazine-card .magazine-highlight {
+  background: #1c3b53 !important;
+  border-color: #365c77 !important;
+}
+#magazine .magazine-card svg,
+.home-journal-teaser .magazine-card svg { color: #7dd3fc !important; }
+
+/* White journal cards with a baby-blue hover. */
+#magazine .magazine-card,
+.home-journal-teaser .magazine-card {
+  background: #ffffff !important;
+  border-color: #d5eaf7 !important;
+  color: #0c4a6e !important;
+  box-shadow: 0 18px 45px rgba(12,74,110,.12) !important;
+  transition: background-color .3s ease, border-color .3s ease, box-shadow .3s ease;
+}
+#magazine .magazine-card:hover,
+.home-journal-teaser .magazine-card:hover,
+.home-journal-teaser .magazine-card:focus-within {
+  background: #eef8ff !important;
+  border-color: #89cff0 !important;
+  box-shadow: 0 20px 48px rgba(56,189,248,.22) !important;
+}
+#magazine .magazine-card h1,
+.home-journal-teaser .magazine-card h2,
+#magazine .magazine-card .magazine-description,
+.home-journal-teaser .magazine-card .magazine-description,
+#magazine .magazine-card .magazine-highlight,
+.home-journal-teaser .magazine-card .magazine-highlight {
+  color: #0c4a6e !important;
+}
+#magazine .magazine-card .magazine-accent,
+.home-journal-teaser .magazine-card .magazine-accent {
+  color: #0284c7 !important;
+  -webkit-text-fill-color: #0284c7 !important;
+}
+#magazine .magazine-card .magazine-badge,
+.home-journal-teaser .magazine-card .magazine-badge,
+#magazine .magazine-card .magazine-highlight,
+.home-journal-teaser .magazine-card .magazine-highlight {
+  background: #f2f9ff !important;
+  border-color: #bae6fd !important;
+  color: #075985 !important;
+}
+#magazine .magazine-card svg,
+.home-journal-teaser .magazine-card svg { color: #0284c7 !important; }
+#magazine .magazine-card-glow,
+.home-journal-teaser .magazine-card-glow { background: transparent !important; }
+@media (prefers-reduced-motion: reduce) {
+  #magazine .magazine-card, .home-journal-teaser .magazine-card { transition: none; }
+}
+
+/* Match the journal to the home page palette. */
+#magazine .magazine-card,
+.home-journal-teaser .magazine-card {
+  background: var(--card) !important;
+  border-color: var(--line) !important;
+  color: var(--ink) !important;
+  box-shadow: var(--shadow) !important;
+}
+#magazine .magazine-card:hover,
+.home-journal-teaser .magazine-card:hover,
+.home-journal-teaser .magazine-card:focus-within {
+  background: var(--surface) !important;
+  border-color: var(--primary) !important;
+  box-shadow: 0 20px 48px rgba(80,204,188,.22) !important;
+}
+#magazine .magazine-card h1,
+.home-journal-teaser .magazine-card h2 {
+  color: var(--ink) !important;
+}
+#magazine .magazine-card .magazine-accent,
+.home-journal-teaser .magazine-card .magazine-accent {
+  color: #237d82 !important;
+  -webkit-text-fill-color: #237d82 !important;
+}
+#magazine .magazine-card .magazine-description,
+.home-journal-teaser .magazine-card .magazine-description {
+  color: var(--muted) !important;
+}
+#magazine .magazine-card .magazine-badge,
+.home-journal-teaser .magazine-card .magazine-badge,
+#magazine .magazine-card .magazine-highlight,
+.home-journal-teaser .magazine-card .magazine-highlight {
+  background: var(--surface) !important;
+  border-color: var(--line) !important;
+  color: #237d82 !important;
+}
+#magazine .magazine-card svg,
+.home-journal-teaser .magazine-card svg { color: var(--deep) !important; }
+
+/* WhatsApp contact on the standalone branch and joining pages. */
+body[data-page] .quick-contact {
+  position: fixed;
+  z-index: 60;
+  bottom: 20px;
+  inset-inline-end: 20px;
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: #50ccbc;
+  color: #102c34;
+  box-shadow: 0 8px 25px rgba(80,204,188,.4);
+}
+body[data-page] .quick-contact .whatsapp-icon { width: 25px; height: 25px; }
+
+@media (min-width: 761px) {
+  .site-header .nav-contact-dropdown:focus-within > .nav-dropdown-menu {
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+  }
+}
+
+.site-header .nav-contact-menu [data-social-label="instagram"] svg {
+  fill: none !important;
+  stroke: currentColor;
+  stroke-width: 2;
 }
