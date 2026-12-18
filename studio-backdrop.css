@@ -1835,3 +1835,46 @@ body[data-page] .quick-contact .whatsapp-icon { width: 25px; height: 25px; }
   stroke: currentColor;
   stroke-width: 2;
 }
+
+/* Branch card logos */
+.branch-card img.branch-card-logo {
+  width: min(78%, 190px) !important;
+  height: 115px !important;
+  max-width: 100% !important;
+  object-fit: contain !important;
+  transform: none !important;
+  margin: 0 auto 10px !important;
+}
+
+@media (max-width: 768px) {
+  .branch-card img.branch-card-logo {
+    width: 78% !important;
+    height: 60px !important;
+    transform: none !important;
+    margin: 0 auto 4px !important;
+  }
+}
+/* English hero: map on the right, copy on the left. */
+html[lang="en"] .hero.section .hero-bg-video {
+  transform: scaleX(-1) !important;
+  object-position: center !important;
+}
+html[lang="en"] .hero-content {
+  text-align: left !important;
+}
+html[lang="en"] .hero-content .hero-brand,
+html[lang="en"] .hero-content .hero-subtitle,
+html[lang="en"] .hero-content .hero-description,
+html[lang="en"] .hero-content .hero-actions {
+  transform: none !important;
+}
+html[lang="en"] .hero-content .hero-actions {
+  justify-content: flex-start !important;
+}
+@media (max-width: 760px) {
+  html[lang="en"] .hero.section .hero-bg-video {
+    transform: scale(1.08) scaleX(-1) !important;
+  }
+}
+/* Language switch temporarily hidden. */
+.site-header .language-switch { display: none !important; }

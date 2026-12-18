@@ -10,7 +10,7 @@
       },
       maps: 'https://maps.app.goo.gl/sdEFymdoueE3Tbi6A',
       phones: ['01127016403'],
-      logo: 'Logos/baraka logo.jpeg'
+      logo: 'Logos/baraka_logo.png'
     },
     {
       id: 2,
@@ -22,7 +22,7 @@
       },
       maps: 'https://maps.app.goo.gl/6DPhfwSG4xnfmXBr9',
       phones: ['01200284350'],
-      logo: 'Logos/alhouda_logo.webp'
+      logo: 'Logos/alhouda_logo.png'
     },
     {
       id: 3,
@@ -34,7 +34,7 @@
       },
       maps: 'https://maps.app.goo.gl/mwm6r7Zeuz6TVsLn7',
       phones: ['0552333630'],
-      logo: 'Logos/alkhatab_logo.jpg'
+      logo: 'Logos/alkhatab_logo.png'
     },
     {
       id: 4,
@@ -46,7 +46,7 @@
       },
       maps: 'https://maps.app.goo.gl/XwHh6XxiXnYhnH9r5',
       phones: ['01063557575', '01066593950'],
-      logo: 'Logos/epidis_logo.jpg'
+      logo: 'Logos/epidis_logo.png'
     },
     {
       id: 5,
@@ -58,7 +58,7 @@
       },
       maps: 'https://maps.app.goo.gl/p6SA15dJnoMM69ew9',
       phones: ['01503344466', '01004445163'],
-      logo: 'Logos/hady_logo.jpg'
+      logo: 'Logos/hady_logo.png'
     },
     {
       id: 6,
@@ -70,7 +70,7 @@
       },
       maps: 'https://maps.app.goo.gl/VPkTTpTihGJvJvoe9',
       phones: ['01006593596', '040-2977730'],
-      logo: 'Logos/elnour_logo.jpg'
+      logo: 'Logos/elnour_logo.png'
     },
     {
       id: 7,
@@ -87,7 +87,7 @@
       address: { ar: '28 شارع إسماعيل كامل، المتفرع من شارع راغب، بجوار محطة مترو حلوان في القاهرة', en: '28 Ismail Kamel Street, off Ragheb Street, beside Helwan Metro Station, Cairo' },
       maps: 'https://maps.app.goo.gl/njfiKWNU9MEs8a5K7',
       phones: ['01002000284', '0228164816'],
-      logo: 'Logos/alfateh_logo.jpg'
+      logo: 'Logos/alfateh_logo.png'
     },
     {
       id: 9,
@@ -96,7 +96,7 @@
       address: { ar: '26 شارع السد العالي، المنطقة الثامنة، مدينة نصر، القاهرة', en: '26 El Sad El Aaly Street, Eighth District, Nasr City, Cairo' },
       maps: 'https://maps.app.goo.gl/7VC2GzPbVT6StGRv9',
       phones: ['01159200622'],
-      logo: 'Logos/safa_logo.jpg'
+      logo: 'Logos/safa_logo.png'
     },
     {
       id: 10,
@@ -105,7 +105,7 @@
       address: { ar: 'تقسيم النيابة الإدارية، برج الحرية، كفر الشيخ', en: 'Administrative Prosecution Division, El Horeya Tower, Kafr El Sheikh' },
       maps: 'https://maps.app.goo.gl/PFpcMKNWDZdJc5aM9',
       phones: ['01023330167', '01012985795'],
-      logo: 'Logos/alfath_logo.jpg'
+      logo: 'Logos/alfath_logo.png'
     }
   ];
 
