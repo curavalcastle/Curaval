@@ -487,3 +487,21 @@ body[dir="rtl"] #why-join-page .benefit-card h2 {
 @media (max-width: 600px) {
   #why-join-page .track-tabs { grid-template-columns: 1fr; }
 }
+
+/* Mobile partnership cards and video covers */
+@media (max-width: 767px) {
+  #why-join-page .benefit-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+  #why-join-page .benefit-card {
+    padding: 28px 24px 104px;
+    min-height: 245px;
+  }
+  #why-join-page .field-video-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+  }
+  #why-join-page .field-video-card { grid-column: span 2; }
+  #why-join-page .field-video-card:nth-child(5) { grid-column: 2 / span 2; }
+}
