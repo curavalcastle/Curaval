@@ -40,7 +40,7 @@
   <div class="scroll-progress" aria-hidden="true"><span></span></div>
   <header class="site-header" id="home">
     <nav class="nav container" aria-label="Primary navigation">
-      <a class="logo" href="#home"><img src="Logos/logo-footer-white.png" alt="Curaval Castle" /><span class="brand-tagline" data-nav="tagline"></span></a>
+      <a class="logo" href="#home" aria-label="Curaval Castle"><img class="logo-light-ink" src="Logos/logo-footer-white.png" alt="Curaval Castle" /><img class="logo-dark-ink" src="Logos/logo-transparent.png" alt="" /><span class="brand-tagline" data-nav="tagline"></span></a>
       <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-navigation"><i data-lucide="menu"></i></button>
       <div class="nav-links" id="primary-navigation"><span class="nav-pill" aria-hidden="true"></span>
         <a href="#home" class="view-link active" data-view="home" data-nav="home"></a>
@@ -61,22 +61,32 @@
 
   <main>
     <section class="hero section">
-      <video class="hero-bg-video" src="Logos/hero-bg.mp4" autoplay loop muted playsinline preload="auto"></video>
+      <video class="hero-bg-video" autoplay loop muted playsinline preload="auto"></video>
       <script>
         (() => {
           const heroVideo = document.currentScript.previousElementSibling;
           const mobileSource = window.matchMedia('(max-width: 760px)');
           const updateHeroSource = () => {
-            const nextSource = mobileSource.matches ? 'Logos/hero-bg_mobile.mp4' : 'Logos/hero-bg.mp4';
-            if (!heroVideo.src.endsWith(nextSource)) {
-              heroVideo.src = nextSource;
+            if (mobileSource.matches) {
+              heroVideo.pause();
+              heroVideo.removeAttribute('src');
               heroVideo.load();
+            } else if (!heroVideo.getAttribute('src')) {
+              heroVideo.src = 'Logos/hero-bg.mp4';
+              heroVideo.load();
+              heroVideo.play().catch(() => {});
             }
           };
           updateHeroSource();
           mobileSource.addEventListener('change', updateHeroSource);
         })();
       </script>
+      <div class="hero-atmosphere" aria-hidden="true"></div>
+      <div class="hero-emblem" aria-hidden="true">
+        <div class="hero-emblem-disc"><img class="hero-relief-art" src="Logos/hero-relief.svg" alt="" />
+          <span class="hero-emblem-mark"></span>
+        </div>
+      </div>
       <div class="container hero-content hero-container">
         <h1 class="hero-brand" data-hero="brand"></h1>
         <p class="hero-subtitle" data-hero="title"></p>
@@ -86,7 +96,7 @@
       </div>
     </section>
 
-    <section class="section about about-carousel-section" id="about" aria-label="About Curaval Castle">
+<section class="section about about-carousel-section" id="about" aria-label="About Curaval Castle">
       <h1 class="about-page-title">من نحن</h1>
       <div class="about-carousel" data-about-carousel tabindex="0">
         <button class="about-carousel-arrow" type="button" data-about-prev aria-label="Previous image"><i data-lucide="chevron-right"></i></button>
@@ -104,9 +114,15 @@
       </div>
     </section>
 
-    <section class="section about-values-section" id="about-values"><div class="container about-page-content reveal"><p class="eyebrow">كيورافال كاسيل</p><h2>القيم والمبادئ</h2><p>نحاول صناعة النموذج الامثل في سوق الدواء المصري الذي يجمع بين الدور الوظيفي والمهني والانساني وبين الدور الاقتصادي بتطوير وادارة الركيزه الاهم في سوق الدواء المصري وهم شركات توزيع الادوية الصغيره والمتوسطه ليصل الدواء امنا من خلالهم من المصنع الى الصيدليه</p></div></section>
+    <section class="section about-values-section" id="about-values"><div class="container about-page-content reveal"><p class="eyebrow">كيورافال كاسيل</p><h2>القيم والمبادئ</h2><p>نحاول صناعة النموذج الامثل في سوق الدواء المصري الذي يجمع بين الدور الوطني والمهني والانساني وبين الدور الاقتصادي بتطوير وادارة الركيزه الاهم في سوق الدواء المصري وهم شركات توزيع الادوية الصغيره والمتوسطه ليصل الدواء امنا من خلالهم من المصنع الى الصيدليه</p></div></section>
     <section class="section tinted about-story-section" id="about-story"><div class="container about-page-content reveal"><p class="eyebrow">كيورافال كاسيل</p><h2>قصتنا</h2><div class="about-story-video"><div class="fb-video" data-href="https://www.facebook.com/reel/1598227094904631" data-allowfullscreen="true" data-show-text="false"></div></div></div></section>
 
+    <section class="mobile-hero-stats" aria-labelledby="mobile-stats-title" hidden>
+      <div class="mobile-stats-inner">
+        <h2 id="mobile-stats-title">إحصائياتنا</h2>
+        <div class="mobile-stats-slot"></div>
+      </div>
+    </section>
     <section class="section tinted" id="services"><div class="container"><div class="section-heading reveal"><p class="eyebrow"><i data-lucide="boxes"></i><span data-services="sectionBadge"></span></p><h2 data-services="mainTitle"></h2></div><div class="services-grid" id="services-grid"></div></div></section>
 
     <section class="section" id="network"><div class="container network-layout"><div class="network-copy reveal"><p class="eyebrow"><i data-lucide="map-pinned"></i><span class="network-label"></span></p><h2 class="network-title"></h2><p class="network-body"></p><div class="coverage-points"><span><i data-lucide="circle-check"></i> 27 Governorates</span><span><i data-lucide="circle-check"></i> +15,000 Facilities</span><span><i data-lucide="circle-check"></i> 24/7 Operations</span></div></div><div class="map-card reveal tilt-card"><div class="map-grid"></div><div class="map-route route-a"></div><div class="map-route route-b"></div><div class="map-route route-c"></div><div class="map-pin pin-a"></div><div class="map-pin pin-b"></div><div class="map-pin pin-c"></div><div class="map-center"><i data-lucide="cross"></i></div><p>EGYPT · NATIONWIDE REACH</p></div></div></section>
@@ -172,5 +188,5 @@
   <div class="branch-modal" id="branch-modal" aria-hidden="true"><div class="branch-dialog" role="dialog" aria-modal="true" aria-labelledby="branch-title"><button class="modal-close" type="button" aria-label="Close"><i data-lucide="x"></i></button><div id="branch-profile"></div></div></div>
   <footer id="contact" class="site-footer"><div class="container footer-layout"><div class="footer-brand"><div class="footer-brand-heading"><img class="footer-logo" src="Logos/logo-footer-white.png" alt="Curaval Castle"/></div><div class="footer-social-links" aria-label="وسائل التواصل الاجتماعي"><a href="https://www.facebook.com/p/Curaval-castle-61563399435298/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.4 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.2v2.3H7.6V13h2.7v8z"/></svg></a><a href="https://www.instagram.com/curavalcastle/?hl=ar" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r=".7"/></svg></a><a href="https://www.youtube.com/channel/UCKY0_jB2gJhsGK5M2rf_v-w" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 23.5 12a31 31 0 0 0-.5-4.8zM10 15.5v-7l6 3.5z"/></svg></a><span class="footer-social-placeholder" aria-label="X">𝕏</span><span class="footer-social-placeholder" aria-label="TikTok">♪</span></div></div><nav class="footer-nav" aria-label="روابط الموقع"><a href="index.html#services">خدماتنا</a><a href="index.html#activities">النشاط المهني والاجتماعي العام للشركة</a><a href="index.html#join-us">انضم إلينا</a></nav><div class="footer-contact"><h3>تواصل معنا</h3><p class="footer-address-line"><i data-lucide="map-pin"></i><span>1/5 شارع عبد المنصف سليمان، متفرع من شارع مصطفى النحاس، المنطقة الثامنة، مدينة نصر، القاهرة (بجوار مدرسة المنهل الخاصة)</span></p><a class="footer-phone-line" href="tel:01143489418" dir="ltr"><span>01143489418</span></a></div></div><div class="container copyright">© 2026 جميع الحقوق محفوظة لشركة كيورافال كاسيل</div></footer>
   <a class="quick-contact" href="https://wa.me/201143489418" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Curaval Castle"><svg class="whatsapp-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.7a8.5 8.5 0 0 1-12.7 7.4L3 20.4l1.3-4.7a8.5 8.5 0 1 1 16.2-4z"/><path d="M8.5 8.1c.3-.4.8-.4 1.1 0l1.1 1.7c.2.3.1.6-.1.9l-.7.8a7 7 0 0 0 2.8 2.8l.8-.8c.3-.2.6-.3.9-.1l1.7 1.1c.4.3.4.8.1 1.1-.6.8-1.5 1.1-2.5.8-2.9-.9-5.2-3.2-6.1-6.1-.3-.9 0-1.7.9-2.2z"/></svg></a>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script><script src="site-shell.js"></script><script src="app.js"></script><script src="branches.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script><script src="site-shell.js"></script><script src="app.js"></script><script src="branches.js"></script><script src="mobile-hero.js"></script>
 </body></html>

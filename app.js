@@ -118,7 +118,52 @@ if(homeJoinCards&&homeJoinLayout){const roleColumn=document.createElement('div')
   }
   window.addEventListener('scroll',updateActiveSection,{passive:true});
   window.addEventListener('resize',updateActiveSection,{passive:true});
-  function renderAboutStoryVideo(){const frame=document.querySelector('#about-story .about-story-video'),player=frame?.querySelector('.fb-video');if(!frame||!player)return;if(window.FB?.XFBML){window.FB.XFBML.parse(frame);return}if(window.facebookStorySdkLoading)return;window.facebookStorySdkLoading=true;window.fbAsyncInit=()=>window.FB?.XFBML?.parse(frame);const sdk=document.createElement('script');sdk.async=true;sdk.defer=true;sdk.crossOrigin='anonymous';sdk.src='https://connect.facebook.net/ar_AR/sdk.js#xfbml=1&version=v3.2';document.head.appendChild(sdk)}
+  function renderAboutStoryVideo() {
+    const frame = document.querySelector('#about-story .about-story-video');
+    if (!frame) return;
+    const videoUrl = 'https://www.facebook.com/reel/1598227094904631';
+    if (matchMedia('(max-width: 760px)').matches) {
+      const width = Math.round(frame.getBoundingClientRect().width);
+      if (!width || frame.dataset.mobileWidth === String(width)) return;
+      const url = new URL('https://www.facebook.com/plugins/video.php');
+      url.searchParams.set('href', videoUrl);
+      url.searchParams.set('width', String(width));
+      url.searchParams.set('show_text', 'false');
+      const iframe = document.createElement('iframe');
+      iframe.src = url.href;
+      iframe.title = 'قصتنا - كيورافال كاسيل';
+      iframe.allow = 'autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share';
+      iframe.allowFullscreen = true;
+      frame.replaceChildren(iframe);
+      frame.dataset.mobileWidth = String(width);
+      if (!frame.storyResizeObserver && window.ResizeObserver) {
+        frame.storyResizeObserver = new ResizeObserver(() => {
+          if (matchMedia('(max-width: 760px)').matches) renderAboutStoryVideo();
+        });
+        frame.storyResizeObserver.observe(frame);
+      }
+      return;
+    }
+    if (frame.dataset.mobileWidth) {
+      delete frame.dataset.mobileWidth;
+      const player = document.createElement('div');
+      player.className = 'fb-video';
+      player.dataset.href = videoUrl;
+      player.dataset.allowfullscreen = 'true';
+      player.dataset.showText = 'false';
+      frame.replaceChildren(player);
+    }
+    if (window.FB?.XFBML) { window.FB.XFBML.parse(frame); return; }
+    if (window.facebookStorySdkLoading) return;
+    window.facebookStorySdkLoading = true;
+    window.fbAsyncInit = () => window.FB?.XFBML?.parse(frame);
+    const sdk = document.createElement('script');
+    sdk.async = true;
+    sdk.defer = true;
+    sdk.crossOrigin = 'anonymous';
+    sdk.src = 'https://connect.facebook.net/ar_AR/sdk.js#xfbml=1&version=v3.2';
+    document.head.appendChild(sdk);
+  }
   function activateView(name,link){Object.values(views).forEach(view=>view.classList.remove('active-view'));(views[name]||home).classList.add('active-view');setActive(link);navigation.classList.remove('open');updateNavbarAppearance();updateActiveSection();if(name==='about')requestAnimationFrame(renderAboutStoryVideo);window.ScrollTrigger?.refresh()}
   function showHome(immediate=false){activateView('home',navigation.querySelector('[data-view="home"]'));window.scrollTo({top:0,left:0,behavior:'instant'})}
   function showView(name,link){activateView(name,link);window.scrollTo({top:0,left:0,behavior:'instant'})}

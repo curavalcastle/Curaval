@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 560">
+  <defs>
+    <radialGradient id="outer" cx="34%" cy="12%" r="88%">
+      <stop stop-color="#fbffff"/>
+      <stop offset=".28" stop-color="#e9f8f6"/>
+      <stop offset=".62" stop-color="#ceeae7"/>
+      <stop offset=".88" stop-color="#b9dcd8"/>
+      <stop offset="1" stop-color="#a7d0cb"/>
+    </radialGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset=".38" stop-color="#e9fbf8"/>
+      <stop offset=".72" stop-color="#9cc9c4"/>
+      <stop offset="1" stop-color="#eefdf9"/>
+    </linearGradient>
+    <radialGradient id="glass" cx="37%" cy="25%" r="78%">
+      <stop stop-color="#faffff"/>
+      <stop offset=".48" stop-color="#e9f9f6"/>
+      <stop offset=".82" stop-color="#ceeae5"/>
+      <stop offset="1" stop-color="#a6d1ca"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#a8d8d1"/>
+      <stop offset=".34" stop-color="#61aaa4"/>
+      <stop offset=".66" stop-color="#448c88"/>
+      <stop offset="1" stop-color="#8bc2b8"/>
+    </linearGradient>
+    <filter id="soft" x="-25%" y="-25%" width="150%" height="150%"><feGaussianBlur stdDeviation="11"/></filter>
+    <filter id="lift" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="1" dy="4" stdDeviation="4" flood-color="#437b73" flood-opacity=".43"/>
+      <feDropShadow dx="-1" dy="-1" stdDeviation="1" flood-color="#fff" flood-opacity=".9"/>
+    </filter>
+  </defs>
+  <circle cx="373" cy="487" r="441" fill="#8fbab3" opacity=".32" filter="url(#soft)"/>
+  <circle cx="370" cy="475" r="446" fill="url(#edge)" stroke="#f4fffd" stroke-width="4"/>
+  <circle cx="370" cy="480" r="433" fill="url(#outer)" stroke="#fff" stroke-opacity=".9" stroke-width="5"/>
+  <circle cx="370" cy="481" r="416" fill="none" stroke="#8fbeb9" stroke-opacity=".65" stroke-width="2.5"/>
+  <circle cx="370" cy="484" r="411" fill="none" stroke="#f4fffd" stroke-opacity=".8" stroke-width="3"/>
+  <circle cx="370" cy="351" r="183" fill="#87b6af" opacity=".32" filter="url(#soft)"/>
+  <circle cx="370" cy="346" r="181" fill="url(#edge)" stroke="#79aba4" stroke-width="2.5"/>
+  <circle cx="370" cy="345" r="175" fill="url(#glass)" stroke="#ddf5ef" stroke-width="3"/>
+  <path d="M210 312 A165 165 0 0 1 474 214" fill="none" stroke="#fff" stroke-opacity=".76" stroke-width="3" stroke-linecap="round"/>
+  <g transform="translate(252 226) scale(.245)" fill="url(#metal)" stroke="#3e8983" stroke-width="3" filter="url(#lift)">
+    <circle cx="60" cy="438" r="49"/><circle cx="60" cy="665" r="49"/>
+    <circle cx="240" cy="515" r="49"/><circle cx="250" cy="290" r="49"/>
+    <circle cx="407" cy="360" r="49"/><circle cx="540" cy="195" r="49"/>
+    <circle cx="670" cy="530" r="49"/><circle cx="515" cy="690" r="49"/>
+    <circle cx="675" cy="755" r="49"/><circle cx="230" cy="860" r="49"/>
+    <circle cx="408" cy="957" r="49"/>
+    <path d="M727 55 754 173 842 160 770 223 801 314 737 257 653 440 684 247 610 203 699 189Z"/>
+    <path d="M610 24 622 51 648 63 622 75 610 103 597 75 572 63 597 51Z"/>
+    <path d="M880 1 891 25 914 36 891 47 880 71 869 47 846 36 869 25Z"/>
+    <path d="M908 135 921 161 948 173 921 186 908 213 896 186 869 173 896 161Z"/>
+    <path d="M870 317 882 341 907 353 882 365 870 391 858 365 833 353 858 341Z"/>
+  </g>
+</svg>
