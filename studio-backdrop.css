@@ -2572,3 +2572,17 @@ html[lang="en"] .hero-content .hero-actions {
   position: relative;
   top: clamp(28px, 4.5vh, 64px);
 }
+/* Use the white wordmark on the navy mobile header. */
+@media (max-width: 760px) {
+  body:has(#home-view.active-view) .site-header:not(.hero-blur) .logo img.logo-light-ink {
+    display: block !important;
+    width: clamp(100px, 27vw, 172px) !important;
+    height: auto !important;
+    max-height: 60px !important;
+    object-fit: contain !important;
+    filter: none !important;
+  }
+  body:has(#home-view.active-view) .site-header:not(.hero-blur) .logo img.logo-dark-ink {
+    display: none !important;
+  }
+}
